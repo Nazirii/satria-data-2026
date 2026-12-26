@@ -1,0 +1,22 @@
+# datasets (only the small document list is kept)
+data/
+!02_semifinal/data/
+02_semifinal/data/*
+!02_semifinal/data/handling_docs.csv
+*.csv
+!02_semifinal/data/handling_docs.csv
+
+# weights, model files and outputs
+weights/
+results/
+bundle/
+embeddings/
+outputs*/
+*.pth
+*.joblib
+*.npz
+*.npy
+
+.env
+__pycache__/
+.ipynb_checkpoints/
